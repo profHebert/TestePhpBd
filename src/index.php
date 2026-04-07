@@ -1,5 +1,3 @@
-<h1>Back-End</h1>
+<h1>Back-End - PHP - Banco de Dados</h1>
 
-<?php
 
-phpinfo();
